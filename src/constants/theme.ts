@@ -24,7 +24,35 @@ export const Colors = {
   },
 } as const;
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
+/** Prime Logistics brand palette, sampled from the logo (gold wing + blue bird). */
+export const Brand = {
+  gold: '#E3C600',
+  goldSoft: '#F4E27A',
+  blue: '#436EB3',
+  blueSoft: '#DCE6F5',
+  navy: '#0F1E3A',
+  navyRaised: '#16294D',
+  ink: '#1B2433',
+  danger: '#D64545',
+  light: {
+    surface: '#F5F7FB',
+    card: '#FFFFFF',
+    border: '#E2E7F0',
+    text: '#1B2433',
+    textMuted: '#5B6578',
+    inputBg: '#F5F7FB',
+  },
+  dark: {
+    surface: '#0A1529',
+    card: '#14223F',
+    border: '#24365C',
+    text: '#F2F5FA',
+    textMuted: '#9AA8C2',
+    inputBg: '#0F1E3A',
+  },
+} as const;
+
+export type ThemeColor =keyof typeof Colors.light & keyof typeof Colors.dark;
 
 export const Fonts = Platform.select({
   ios: {
